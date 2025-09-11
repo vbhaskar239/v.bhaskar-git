@@ -1,0 +1,16 @@
+.conatiner_element_1{
+    width: 100px;
+    height: 100px;
+    border-color: aqua;
+    border:10x solid;
+
+    padding: 10px;
+    border: 10px solid;
+
+}
+
+*{
+    background-color: aqua;
+
+
+}

@@ -1,0 +1,72 @@
+# pass by value
+
+def add(a,b):
+    return a+b
+
+
+c,d=10,20
+print(add(c,d))
+
+
+#pass by refef=rence vs pass by object reference
+
+#pass by value =>not in python
+#pass by reference
+
+
+#pass by object reference
+
+
+def check_function(num1):
+    print(id(num1))
+
+
+a=10
+check_function(a)
+print(a)
+
+
+
+#pass by object reference 
+
+
+def check_functions(num1):
+    num1[1]=5
+    print(num1)
+
+
+a={'1':'a','2':'b'}
+check_function(a)
+print(a)
+
+print(check_function(10))
+
+
+list1=[10,20,30]
+print([x **2 for x in list1])
+
+
+
+num1=7
+for i in range(2,num1//2+1):
+    if num1 % i==0:
+        print('Not a prime number')
+        break
+    else:
+        print('Prime')
+
+
+
+num1=9
+i=2
+
+
+while i<(num1//2+1):
+    if num1 % i==0:
+        print('Not a prime number')
+        break
+    i+=1
+else:
+    print('Prime')
+
+
